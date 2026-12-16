@@ -1,0 +1,91 @@
+name: Bug report
+description: Something isn't working as expected on Windows, Linux, Android, or the website.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Pairfleet smoother!
+        **Security or privacy issue?** Please do not post it here — email [support@pairfleet.com](mailto:support@pairfleet.com) privately instead (see `SECURITY.md`).
+        Please also avoid posting passwords, account tokens, or screenshots containing private information.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which device had the problem?
+      options:
+        - Windows
+        - Linux
+        - Android
+        - Website (pairfleet.com)
+        - Multiple devices
+    validations:
+      required: true
+
+  - type: dropdown
+    id: peer_platform
+    attributes:
+      label: Which other device were you connecting to? (optional)
+      options:
+        - Not applicable / single device
+        - Windows
+        - Linux
+        - Android
+    validations:
+      required: false
+
+  - type: input
+    id: os_details
+    attributes:
+      label: System details
+      description: Your OS version and desktop or phone model (for example, Windows 11, Ubuntu 24.04 GNOME Wayland, or Pixel 8 on Android 15).
+      placeholder: "e.g. Ubuntu 24.04 (GNOME, Wayland) / Windows 11 / Pixel 8 (Android 15)"
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Pairfleet version
+      description: You can find this in Pairfleet under Settings -> About.
+      placeholder: "e.g. 0.1.1"
+    validations:
+      required: false
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Tell us in plain words what went wrong.
+      placeholder: "Describe what you saw when the problem happened..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: "Describe what you expected instead..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we try this ourselves?
+      placeholder: |
+        1. Open Pairfleet on...
+        2. Click or tap...
+        3. See...
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else? (optional)
+      description: Screenshots, screen recordings, or extra notes. Please blur any personal details before uploading.
+    validations:
+      required: false

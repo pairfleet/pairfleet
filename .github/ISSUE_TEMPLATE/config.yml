@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security issue privately
+    url: https://github.com/pairfleet/pairfleet/blob/main/SECURITY.md
+    about: Please do not open a public issue for security vulnerabilities. Read SECURITY.md and email support@pairfleet.com privately.
+  - name: Everyday guides & setup help
+    url: https://pairfleet.com/guides
+    about: Short, plain-English walkthroughs for using Pairfleet across Windows, Linux, and Android.
+  - name: Download Pairfleet
+    url: https://pairfleet.com/download
+    about: Get the latest installers for Windows, Linux, and Android.

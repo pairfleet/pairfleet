@@ -1,0 +1,49 @@
+name: Feature request
+description: Suggest an improvement or a new everyday capability for Pairfleet.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We'd love to hear what would make Pairfleet feel even easier across your devices!
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which platform(s) is this for?
+      options:
+        - All platforms
+        - Windows
+        - Linux
+        - Android
+        - iPhone / iPad
+        - Website (pairfleet.com)
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to be able to do?
+      description: Describe your idea in plain words.
+      placeholder: "I'd love to be able to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: How would this help your everyday workflow?
+      description: Tell us about the situation where this would make life easier.
+      placeholder: "When I'm using my phone from my desk..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Any extra details or ideas? (optional)
+      placeholder: "Mockups, examples, or extra context..."
+    validations:
+      required: false
